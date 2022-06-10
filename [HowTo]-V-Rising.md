@@ -18,4 +18,5 @@ To use V-Rising with sleeping-linux-gsm without LinuxGSM (in fact)...
     startCmd: "./start.sh"
     asyncStart: true
     stopCmd: "killall -s SIGINT VRisingServer.exe"
-    workingDirectory: /home/user/vrising`
+    workingDirectory: /home/user/vrising
+`
